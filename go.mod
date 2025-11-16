@@ -1,3 +1,3 @@
-module firstcommit
+module Rubik
 
 go 1.25.4
