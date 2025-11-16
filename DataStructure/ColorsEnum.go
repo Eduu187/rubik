@@ -35,5 +35,8 @@ func GetSticker(face uint64, index int) ColorsEnum {
 }
 
 func SetSticker(face uint64, index int, color ColorsEnum) uint64 {
+	mask := uint64(0xFF) << (8 * index)
+	face &= ^mask
 
+	face |= uint64(color) << (8 * index)
 }

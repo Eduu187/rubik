@@ -5,8 +5,7 @@ import (
 	"fmt"
 )
 
-// RotateFrontClockwise F movement
-func RotateFrontClockwise(face uint64) uint64 {
+func RotateFaceClockwise(face uint64) uint64 {
 	stickers := make([]DataStructure.ColorsEnum, 9)
 
 	for i := 0; i < 9; i++ {
@@ -24,7 +23,6 @@ func RotateFrontClockwise(face uint64) uint64 {
 		newFace |= uint64(color) << (8 * i)
 	}
 
-	fmt.Println("F")
 	return newFace
 }
 
@@ -34,8 +32,7 @@ func RotateFrontClockwise(face uint64) uint64 {
 	6 7 8
 */
 
-// RotateFrontCounterClockwise F' movement
-func RotateFrontCounterClockwise(face uint64) uint64 {
+func RotateFaceCounterClockwise(face uint64) uint64 {
 	stickers := make([]DataStructure.ColorsEnum, 9)
 
 	for i := 0; i < 9; i++ {
